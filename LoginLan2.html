@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login/Register Overlay</title>
+    <link rel="stylesheet" href="styleLogin_2.css" />
+  </head>
+  <body>
+    <div class="container" id="container">
+      <!-- Register Form -->
+      <div class="form-container sign-up-container">
+        <form action="#">
+          <h1>Register here.</h1>
+          <input type="text" placeholder="Username" />
+          <input type="email" placeholder="Email" />
+          <input type="password" placeholder="Password" />
+          <button>Register</button>
+        </form>
+      </div>
+
+      <!-- Login Form -->
+      <div class="form-container sign-in-container">
+        <form action="#">
+          <h1>Login here.</h1>
+          <input type="text" placeholder="Username" />
+          <input type="password" placeholder="Password" />
+          <div class="content">
+            <div class="checkbox">
+              <input type="checkbox" id="checkbox" />
+              <label>Remember me</label>
+            </div>
+            <div class="pass-link"><a href="#">Forgot password?</a></div>
+          </div>
+          <button>Login</button>
+        </form>
+      </div>
+
+      <!-- Overlay -->
+      <div class="overlay-container">
+        <div class="overlay">
+          <div class="overlay-panel overlay-left">
+            <h1>Hello <br />friends</h1>
+            <p>If you have an account, login here and have fun</p>
+            <button class="ghost" id="signIn">Login</button>
+          </div>
+          <div class="overlay-panel overlay-right">
+            <h1>Start your <br />journey now</h1>
+            <p>
+              If you don't have an account yet, join us and start your journey
+            </p>
+            <button class="ghost" id="signUp">Register</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
